@@ -1,0 +1,28 @@
+Package: MFF
+Type: Package
+Title: Meta Fuzzy Functions
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Nihat", "Tak",
+      email = "nihattak@gmail.com",
+      role = c("aut", "cre")
+    ),
+    person(
+      "Sadık", "Çoban",
+      email = "sadikc716@gmail.com",
+      role = "aut"
+    )
+  )
+Description: Ensembles various prediction models for regression via meta fuzzy functions with different clustering methods.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: glmnet, randomForest, xgboost, lightgbm, e1071, ppclust
+Suggests: knitr, rmarkdown, MASS
+NeedsCompilation: no
+Packaged: 2026-02-03 08:45:23 UTC; sadik
+Author: Nihat Tak [aut, cre],
+  Sadık Çoban [aut]
+Maintainer: Nihat Tak <nihattak@gmail.com>
